@@ -1,3 +1,7 @@
+
+
+
+***
 # Wiki du projet DTA JAVA
 
 
@@ -26,3 +30,4 @@ Welcome to the dtaformation.github.io wiki!
 [Jean-Philippe DIDIER](https://github.com/DTAFormation/dtaformation.github.io/wiki/DIDIER-Jean-Philippe)
 
 [Shang PAGOTTO](https://github.com/DTAFormation/dtaformation.github.io/wiki/Shang-PAGOTTO)
+***
