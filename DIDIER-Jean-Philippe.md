@@ -3,5 +3,5 @@
 ## Présentation :
 25 ans, ingénieur en informatique,
 
-## image :
+## Image :
 ![](https://github.com/DTAFormation/dtaformation.github.io/blob/master/images/grizzly.jpg)
