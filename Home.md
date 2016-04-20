@@ -29,7 +29,7 @@ ce projet a pour but de mettre a l'épreuve nos compétence a l'utilisation de G
 
 +[Olivier LE FLOHIC](https://github.com/DTAFormation/dtaformation.github.io/wiki/Olivier-LE-FLOHIC)
 
-[Jean-Philippe DIDIER](https://github.com/DTAFormation/dtaformation.github.io/wiki/DIDIER-Jean-Philippe)
++[Jean-Philippe DIDIER](https://github.com/DTAFormation/dtaformation.github.io/wiki/DIDIER-Jean-Philippe)
 
-[Shang PAGOTTO](https://github.com/DTAFormation/dtaformation.github.io/wiki/Shang-PAGOTTO)
++[Shang PAGOTTO](https://github.com/DTAFormation/dtaformation.github.io/wiki/Shang-PAGOTTO)
 ***
