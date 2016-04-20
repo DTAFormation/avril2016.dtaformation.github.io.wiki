@@ -1,0 +1,1 @@
+Cette page pourrait être remplie davantage, mais elle n'y voit pas d'avantage. Peut-être que c'est trop tôt, dans ce cas on parle d'"avant-âge", sans en dire plus cependant.
