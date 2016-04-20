@@ -4,4 +4,5 @@
 Welcome to the dtaformation.github.io wiki!
 
 [Antonin Monmarthe](https://github.com/DTAFormation/dtaformation.github.io/wiki/Antonin-MONMARTHE)
+
 [Etienne Bohain](https://github.com/DTAFormation/dtaformation.github.io/wiki/Etienne-Bohain)
