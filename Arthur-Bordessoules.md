@@ -1,6 +1,7 @@
 Biographie
 
 Arthur Bordessoules, 28ans, ingénieur informatique en formation Java EE.
+
 [mon cv do you buzz](http://www.doyoubuzz.com/arthur-bordessoules)
 
 Photo
