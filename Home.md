@@ -24,3 +24,5 @@ Welcome to the dtaformation.github.io wiki!
 [Olivier LE FLOHIC](https://github.com/DTAFormation/dtaformation.github.io/wiki/Olivier-LE-FLOHIC)
 
 [Jean-Philippe DIDIER](https://github.com/DTAFormation/dtaformation.github.io/wiki/DIDIER-Jean-Philippe)
+
+[Shang PAGOTTO](https://github.com/DTAFormation/dtaformation.github.io/wiki/Shang-PAGOTTO)
