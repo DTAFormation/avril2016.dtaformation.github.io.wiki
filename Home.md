@@ -9,9 +9,9 @@ Welcome to the dtaformation.github.io wiki!
 
 ce projet a pour but de mettre a l'épreuve nos compétence a l'utilisation de Github et a l'environement Web 
 
-+[Arthur Bordessoules](https://github.com/DTAFormation/dtaformation.github.io/wiki/Arthur-Bordessoules)
+*[Arthur Bordessoules](https://github.com/DTAFormation/dtaformation.github.io/wiki/Arthur-Bordessoules)
 
-+[Etienne Bohain](https://github.com/DTAFormation/dtaformation.github.io/wiki/Etienne-Bohain)
+*[Etienne Bohain](https://github.com/DTAFormation/dtaformation.github.io/wiki/Etienne-Bohain)
 
 +[Antonin Monmarthe](https://github.com/DTAFormation/dtaformation.github.io/wiki/Antonin-MONMARTHE)
 
