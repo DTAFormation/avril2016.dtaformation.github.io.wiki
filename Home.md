@@ -18,3 +18,5 @@ Welcome to the dtaformation.github.io wiki!
 [Lemattre Albin](https://github.com/DTAFormation/dtaformation.github.io/wiki/Albin-LEMATTRE)
 
 [Kevin MOKILI](https://github.com/DTAFormation/dtaformation.github.io/wiki/Kevin-MOKILI)
+
+[Anthony Auzizeau](https://github.com/DTAFormation/dtaformation.github.io/wiki/Anthony-Auzizeau)
