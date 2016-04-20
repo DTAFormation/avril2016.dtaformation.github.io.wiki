@@ -8,3 +8,5 @@ Welcome to the dtaformation.github.io wiki!
 [Etienne Bohain](https://github.com/DTAFormation/dtaformation.github.io/wiki/Etienne-Bohain)
 
 [Nicolas Jezequel](https://github.com/DTAFormation/dtaformation.github.io/wiki/Nicolas-Jezequel)
+
+[Valentin Michel](https://github.com/DTAFormation/dtaformation.github.io/wiki/Valentin-MICHEL)
