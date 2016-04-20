@@ -16,3 +16,5 @@ Welcome to the dtaformation.github.io wiki!
 [Perchaud Samuel](https://github.com/DTAFormation/dtaformation.github.io/wiki/Perchaud-Samuel)
 
 [Lemattre Albin](https://github.com/DTAFormation/dtaformation.github.io/wiki/Albin-LEMATTRE)
+
+[Kevin MOKILI](https://github.com/DTAFormation/dtaformation.github.io/wiki/Kevin-MOKILI)
