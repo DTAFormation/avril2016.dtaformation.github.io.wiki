@@ -17,7 +17,7 @@ Welcome to the dtaformation.github.io wiki!
 
 [Valentin Michel](https://github.com/DTAFormation/dtaformation.github.io/wiki/Valentin-MICHEL)
 
-[Perchaud Samuel](https://github.com/DTAFormation/dtaformation.github.io/wiki/Perchaud-Samuel)
+**[Perchaud Samuel](https://github.com/DTAFormation/dtaformation.github.io/wiki/Perchaud-Samuel)**
 
 [Lemattre Albin](https://github.com/DTAFormation/dtaformation.github.io/wiki/Albin-LEMATTRE)
 
